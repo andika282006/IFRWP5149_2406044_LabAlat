@@ -7,15 +7,15 @@ case, aktor, atau kebutuhan di luar diagram SIA Pertemuan 4. Tidak ada
 contoh jawaban SIA di dalam jobsheet ini.
 
 
-| No. | ID | Nama use case | Aktor |
-|---|---|---|---|
-| 1 | SIA-UC07 | Lihat Kalender Akademik | Civitas Akademika |
-| 2 | SIA-UC08 | Input Nilai Mata Kuliah | Dosen |
-| 3 | SIA-UC09 | Lihat KHS | Mahasiswa |
-| 4 | SIA-UC10 | Kelola Data Mahasiswa | Admin Akademik |
-| 5 | SIA-UC11 | Tambah Data Mahasiswa | Admin Akademik |
-| 6 | SIA-UC12 | Ubah Data Mahasiswa | Admin Akademik |
-| 7 | SIA-UC13 | Hapus Data Mahasiswa | Admin Akademik |
+| No. | ID       | Nama use case             | Aktor             |
+|-----|----------|---------------------------|-------------------|
+| 1   | SIA-UC07 | Lihat Kalender Akademik   | Civitas Akademika |
+| 2   | SIA-UC08 | Input Nilai Mata Kuliah   | Dosen             |
+| 3   | SIA-UC09 | Lihat KHS                 | Mahasiswa         |
+| 4   | SIA-UC10 | Kelola Data Mahasiswa     | Admin Akademik    |
+| 5   | SIA-UC11 | Tambah Data Mahasiswa     | Admin Akademik    |
+| 6   | SIA-UC12 | Ubah Data Mahasiswa       | Admin Akademik    |
+| 7   | SIA-UC13 | Hapus Data Mahasiswa      | Admin Akademik    |
 
 UC07 ditulis satu kali atas nama Civitas Akademika.
 UC08 hanya dapat dilakukan dosen pengampu dan menyebut SIA-CO01 pada keterangannya.
